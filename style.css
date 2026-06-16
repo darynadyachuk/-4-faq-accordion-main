@@ -58,12 +58,9 @@ button {
   
 }
 
-button img {
-  margin-inline-start: 1rem;
-}
-
-button:hover span {
-  color: var(--clr-bright-purple);
+span {
+  font-weight: 700;
+  color: var(--clr-purple-950);
 }
 
 p{
@@ -71,15 +68,16 @@ p{
     margin-block-end: 1rem;
 }
 
-span {
-  font-weight: 700;
-  color: var(--clr-purple-950);
-}
-
-
-
 hr {
   border: 1px solid var(--clr-purple-100);
+}
+
+button img {
+  margin-inline-start: 1rem;
+}
+
+button:hover span {
+  color: var(--clr-bright-purple);
 }
 
 .header-space {
