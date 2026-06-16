@@ -17,17 +17,15 @@
 }
 
 body {
-  min-height:100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
   background-color: var(--clr-purple-100);
   font-family: var(--font-family);
   font-size: 0.7rem;
   background-image: url("./assets/images/background-pattern-mobile.svg");
   background-repeat: no-repeat;
-  background-size: auto 30vh;
+  background-size: auto 46vh;
   background-position: top center;
   margin-block-start: 0;
 }
@@ -36,8 +34,8 @@ main {
   max-width: 36rem;
   background-color: var(--clr-white);
   border-radius: 1rem;
-  padding: 1rem;
-  margin-inline: 1.5rem;
+  padding: 2.5rem;
+  margin-block-start: 13rem;
 }
 
 footer {
@@ -67,6 +65,7 @@ span {
 p{
     font-size: 1rem;
     margin-block-end: 1rem;
+    color: var(--clr-purple-600)
 }
 
 hr {
@@ -93,7 +92,7 @@ button:hover span {
 
 @media (min-width: 19rem) {
   body {
-    font-size: 1.7rem;
+    font-size: 1.4rem;
     background-image: url("./assets/images/background-pattern-desktop.svg");
   }
   footer{
